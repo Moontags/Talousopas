@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toiminimiyrittäjän tärkeimmät asiat</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap");
+    :root {
+      --bg: #ffffff;
+      --card: #ffffff;
+      --primary: #111111;
+      --secondary: #111111;
+      --muted: #5f5f5f;
+      --ok: #111111;
+      --warn: #111111;
+      --border: #e6e6e6;
+      --soft: #f5f5f5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--secondary);
+      line-height: 1.6;
+    }
+    header {
+      background: #111111;
+      color: #ffffff;
+      padding: 3rem 1.25rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 .5rem;
+      font-size: 2.25rem;
+      font-family: "Playfair Display", "Times New Roman", serif;
+      font-weight: 600;
+      letter-spacing: .2px;
+    }
+    header p { margin: 0; opacity: .9; }
+    main {
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem 3rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.4rem 1.4rem 1.6rem;
+      box-shadow: 0 14px 30px rgba(0,0,0,.08);
+      border: 1px solid var(--border);
+    }
+    .card h2 {
+      margin-top: 0;
+      font-size: 1.25rem;
+      font-family: "Playfair Display", "Times New Roman", serif;
+      font-weight: 600;
+    }
+    .card ul { padding-left: 1.1rem; margin: .5rem 0; }
+    .card li { margin-bottom: .4rem; }
+    .tag {
+      display: inline-block;
+      font-size: .75rem;
+      padding: .15rem .5rem;
+      border-radius: 999px;
+      margin-left: .4rem;
+      background: var(--soft);
+      color: var(--secondary);
+      border: 1px solid var(--border);
+      vertical-align: middle;
+    }
+    .good { color: var(--ok); font-weight: 600; }
+    .warn { color: var(--warn); font-weight: 600; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: .9rem;
+      margin-top: 3rem;
+    }
+    .formula {
+      background: var(--soft);
+      border-radius: 10px;
+      padding: .75rem 1rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: .9rem;
+      margin: .6rem 0 1rem;
+      border: 1px solid var(--border);
+    }
+    .section-title {
+      font-size: 1.5rem;
+      margin: 2.5rem 0 1rem;
+      color: var(--primary);
+      font-weight: 600;
+      font-family: "Playfair Display", "Times New Roman", serif;
+    }
+    @media (max-width: 720px) {
+      header { padding: 2.5rem 1rem; }
+      header h1 { font-size: 1.9rem; }
+      main { margin: 1.5rem auto; padding: 0 1rem 2.5rem; }
+      .grid { grid-template-columns: 1fr; gap: 1.1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Toiminimiyrittäjän tärkeimmät asiat</h1>
+    <p>Käytännönläheinen muistilista talouteen, verotukseen ja vakuutuksiin</p>
+  </header>
+
+  <main>
+    <h3 class="section-title">📊 Talous ja kirjanpito</h3>
+    <section class="grid">
+      <div class="card">
+        <h2>Liikevaihto</h2>
+        <ul>
+          <li>Yrityksen myynnin kokonaismäärä (ilman ALV:tä, jos ALV-velvollinen)</li>
+          <li>Ei ole sama asia kuin oma palkka</li>
+          <li>Vaikuttaa mm. ALV-velvollisuuteen</li>
+        </ul>
+        <div class="formula">Liikevaihto = Myyntilaskut yhteensä</div>
+      </div>
+
+      <div class="card">
+        <h2>Kulut</h2>
+        <ul>
+          <li>Yritystoimintaan liittyvät menot</li>
+          <li>Esim. välineet, puhelin, netti, kotitoimisto</li>
+          <li>Osittainen yksityiskäyttö jaetaan prosenttiosuudella</li>
+        </ul>
+        <span class="tag">Kirjanpito</span>
+      </div>
+
+      <div class="card">
+        <h2>Liikevoitto</h2>
+        <ul>
+          <li>Se, mikä jää jäljelle kulujen jälkeen</li>
+          <li>Ei vielä lopullinen verotettava tulo</li>
+        </ul>
+        <div class="formula">Liikevoitto = Liikevaihto − Kulut</div>
+      </div>
+
+      <div class="card">
+        <h2>Kirjanpitovelvollisuus</h2>
+        <ul>
+          <li>Toiminimiyrittäjällä aina kirjanpitovelvollisuus</li>
+          <li>Yksinkertaistettu kirjanpito riittää useimmiten</li>
+          <li>Tilikausi = kalenterivuosi (ellei erikseen päätetä)</li>
+          <li>Tositteet säilytettävä 6 vuotta</li>
+        </ul>
+        <span class="tag">Pakollinen</span>
+      </div>
+
+      <div class="card">
+        <h2>Kassavirta</h2>
+        <ul>
+          <li>Rahan todellinen liike tilillä</li>
+          <li>Laskutus ei = raha tilillä</li>
+          <li>Tärkeää maksukyvyn kannalta</li>
+        </ul>
+        <span class="tag">Selviytyminen</span>
+      </div>
+
+      <div class="card">
+        <h2>Tilinpäätös ja veroilmoitus</h2>
+        <ul>
+          <li>Tehdään kerran vuodessa</li>
+          <li>Määräaika yleensä 4 kk tilikauden päättymisestä</li>
+          <li>Veroilmoitus pohjautuu tilinpäätökseen</li>
+          <li>Kannattaa tehdä ajoissa!</li>
+        </ul>
+        <span class="tag">Vuosittainen</span>
+      </div>
+    </section>
+
+    <h3 class="section-title">💰 Verotus</h3>
+    <section class="grid">
+      <div class="card">
+        <h2>Verotettava tulo</h2>
+        <ul>
+          <li>Toiminimellä yritystulo on yrittäjän henkilökohtaista tuloa</li>
+          <li>Jaetaan ansio- ja pääomatuloon</li>
+          <li>Ansio-osuus verotetaan progressiivisesti</li>
+        </ul>
+        <span class="tag">Tulovero</span>
+      </div>
+
+      <div class="card">
+        <h2>Ennakkoverot</h2>
+        <ul>
+          <li>Verohallinnolta tulee ennakkoveropäätös</li>
+          <li>Verojen maksu yleensä kahdessa erässä</li>
+          <li>Kannattaa tarkistaa vuoden aikana, onko arvio riittävä</li>
+          <li>Välttyy jälkiveroilta ja koroilta</li>
+        </ul>
+        <p class="warn">Säästä rahaa veroihin etukäteen!</p>
+      </div>
+
+      <div class="card">
+        <h2>ALV (arvonlisävero)</h2>
+        <ul>
+          <li>ALV-velvollisuus alkaa, kun liikevaihto ylittää <strong>15 000 € / vuosi</strong></li>
+          <li>ALV ei ole yrityksen tuloa</li>
+          <li>Ostoihin sisältyvän ALV:n voi vähentää, jos ALV-rekisterissä</li>
+        </ul>
+        <p class="good">Alle rajan → kulut kirjataan ALV:n kanssa</p>
+      </div>
+
+      <div class="card">
+        <h2>ALV-ilmoitukset</h2>
+        <ul>
+          <li>ALV-velvollisena ilmoitukset Verohallinnolle säännöllisesti</li>
+          <li>Kuukausittain, neljännesvuosittain tai vuosittain (riippuu liikevaihdosta)</li>
+          <li>Myöhästymisestä viivästysmaksu</li>
+          <li>Ilmoitus tehdään OmaVerossa</li>
+        </ul>
+        <span class="tag">Määräajat!</span>
+      </div>
+    </section>
+
+    <h3 class="section-title">🛡️ Vakuutukset</h3>
+    <section class="grid">
+      <div class="card">
+        <h2>YEL (yrittäjän eläkevakuutus)</h2>
+        <ul>
+          <li>Koskee yrittäjää, ei yritystä</li>
+          <li>Pakollinen, jos työtulo ≥ ~9 000 € / vuosi</li>
+          <li>Perusta eläkkeelle, sairaspäivärahalle ja vanhempainpäivärahalle</li>
+          <li>YEL-maksut ovat vähennyskelpoisia</li>
+        </ul>
+        <p class="warn">Työtulo ≠ liikevaihto</p>
+      </div>
+
+      <div class="card">
+        <h2>Tapaturmavakuutus</h2>
+        <ul>
+          <li>Vapaaehtainen, mutta erittäin suositeltava</li>
+          <li>Korvaa työtapaturmat ja ammattitaudit</li>
+          <li>Tärkeä varsinkin fyysistä työtä tekevälle</li>
+          <li>Suhteellisen edullinen</li>
+        </ul>
+        <span class="tag">Suositus</span>
+      </div>
+
+      <div class="card">
+        <h2>Vastuuvakuutus</h2>
+        <ul>
+          <li>Toimialasta riippuen välttämätön tai suositeltava</li>
+          <li>Kattaa kolmansille osapuolille aiheuttamasi vahingot</li>
+          <li>Esim. konsultti, valokuvaaja, rakennusala</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Sairauskuluvakuutus</h2>
+        <ul>
+          <li>Vapaaehtainen lisäturva</li>
+          <li>YEL ei kata kaikkia sairaanhoitokuluja</li>
+          <li>Voi olla tärkeä, jos ei muuta terveysvakuutusta</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Työttömyysturva</h2>
+        <ul>
+          <li>Yrittäjällä ei automaattista ansiosidonnaista</li>
+          <li>Voi liittyä yrittäjäkassaan (vapaaehtoisesti)</li>
+          <li>Peruspäiväraha Kelasta tietyin ehdoin</li>
+          <li>Edellyttää YEL-vakuutusta</li>
+        </ul>
+        <span class="tag">Valinnainen</span>
+      </div>
+
+      <div class="card">
+        <h2>TEL (TyEL)</h2>
+        <ul>
+          <li>Koskee palkattuja työntekijöitä</li>
+          <li>Ei koske yksin toimivaa toiminimiyrittäjää</li>
+          <li>Tulee ajankohtaiseksi, jos palkkaat työntekijän</li>
+        </ul>
+      </div>
+    </section>
+
+    <h3 class="section-title">✅ Muistettavaa arjessa</h3>
+    <section class="grid">
+      <div class="card">
+        <h2>Käytännön vinkit</h2>
+        <ul>
+          <li>Pidä yritystili erillään henkilökohtaisesta</li>
+          <li>Säästä rahaa veroihin etukäteen (n. 20-30% liikevoitosta)</li>
+          <li>Pidä kuitit ja kirjanpito ajan tasalla</li>
+          <li>Tee säännöllisiä otoksia kassavirrasta</li>
+          <li>Varaudu huonompiin kuukausiin</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Tärkeät määräajat</h2>
+        <ul>
+          <li>ALV-ilmoitus: määräytyy ilmoituskauden mukaan</li>
+          <li>Ennakkoverot: yleensä helmikuu ja syyskuu</li>
+          <li>Tilinpäätös: 4 kk tilikauden päättymisestä</li>
+          <li>Veroilmoitus: yleensä touko-kesäkuussa</li>
+        </ul>
+        <p class="warn">Merkitse kalenteriin!</p>
+      </div>
+
+      <div class="card">
+        <h2>Apua saatavilla</h2>
+        <ul>
+          <li>Verohallinnon asiakaspalvelu ja ohjeet</li>
+          <li>Yrittäjäjärjestöt (esim. Suomen Yrittäjät)</li>
+          <li>Tilitoimistot kirjanpitoon ja verotukseen</li>
+          <li>YEL-vakuutusyhtiöiden neuvonta</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>Tämä kooste on tehty yrittäjän arkea varten – ei virallinen veroneuvonta.</p>
+      <p style="margin-top: .5rem; font-size: .85rem;">Tarkista aina ajantasaiset tiedot Verohallinnon sivuilta.</p>
+    </footer>
+  </main>
+</body>
+</html>
